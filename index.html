@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Buckfire Law | Ann Arbor Personal Injury Lawyers</title>
+<meta name="description" content="Michigan personal injury lawyers. No fee until you win. 847+ Google reviews, 4.9 stars. Free case review. Serving Ann Arbor and all of Michigan since 1969."/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--navy:#0C1A2A;--navy2:#111F30;--navy3:#162538;--slate:#1E2D3E;--steel:#3A4D5F;--muted:#7B8D9E;--silver:#A8B5C2;--light:#D1D9E0;--off:#F0F2F4;--wh:#FAFBFC;--brass:#B8962E;--brass-l:#D4B44A;--brass-gl:#E8CD6A;--red-a:#C0392B;--fd:'Libre Baskerville',Georgia,serif;--fb:'Instrument Sans',sans-serif;--mw:1200px;--sp:clamp(5rem,10vw,8rem)}
+html{scroll-behavior:smooth}
+body{font-family:var(--fb);background:var(--navy);color:var(--light);line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}button{cursor:pointer;border:none;background:none;font-family:inherit}
+.w{width:88%;max-width:var(--mw);margin:0 auto}
+@keyframes fu{from{opacity:0;transform:translateY(36px)}to{opacity:1;transform:translateY(0)}}
+@keyframes si{from{opacity:0;transform:scale(.95)}to{opacity:1;transform:scale(1)}}
+@keyframes count{from{opacity:0}to{opacity:1}}
+.rv{opacity:0;transform:translateY(32px);transition:all .85s cubic-bezier(.22,1,.36,1)}.rv.v{opacity:1;transform:translateY(0)}.rd1{transition-delay:.1s}.rd2{transition-delay:.2s}.rd3{transition-delay:.3s}
+
+/* NAV */
+.nav{position:fixed;top:0;left:0;right:0;z-index:100;transition:all .5s}
+.nav.sc{background:rgba(12,26,42,.94);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);border-bottom:1px solid rgba(184,150,46,.08)}
+.ni{display:flex;align-items:center;justify-content:space-between;padding:1.1rem 0}
+.nb{font-family:var(--fd);font-size:1.3rem;font-weight:700;color:var(--wh);letter-spacing:-.01em}
+.nb span{color:var(--brass-l)}
+.nl{display:flex;align-items:center;gap:2rem;list-style:none}
+.nl a{font-size:.8rem;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--silver);transition:color .3s}
+.nl a:hover{color:var(--wh)}
+.nc{padding:.65rem 1.5rem;background:var(--brass);color:var(--navy)!important;font-weight:600;letter-spacing:.08em;transition:all .3s}
+.nc:hover{background:var(--brass-l)}
+.np{font-weight:600;color:var(--brass-l)!important;display:flex;align-items:center;gap:.35rem}
+.np svg{width:14px;height:14px;stroke:var(--brass-l);fill:none;stroke-width:2}
+.nt{display:none;flex-direction:column;gap:5px;width:28px;padding:4px 0}.nt span{height:2px;background:var(--wh);border-radius:1px}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;position:relative;overflow:hidden;background:var(--navy)}
+.hbg{position:absolute;inset:0;background:radial-gradient(ellipse 50% 50% at 30% 60%,rgba(184,150,46,.04) 0%,transparent 70%),radial-gradient(ellipse 40% 40% at 80% 30%,rgba(184,150,46,.03) 0%,transparent 60%);pointer-events:none}
+.hlt{position:absolute;bottom:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(184,150,46,.15),transparent)}
+.hg{display:grid;grid-template-columns:1.15fr .85fr;gap:4rem;align-items:center;padding:8rem 0 5rem;position:relative;z-index:2}
+.htag{display:inline-flex;align-items:center;gap:.75rem;font-size:.7rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--brass-l);margin-bottom:1.75rem;opacity:0;animation:fu .8s ease .2s forwards}
+.htag::before{content:'';width:32px;height:2px;background:var(--brass)}
+.hero h1{font-family:var(--fd);font-size:clamp(2.5rem,4.5vw,3.75rem);font-weight:700;line-height:1.15;color:var(--wh);margin-bottom:1.5rem;opacity:0;animation:fu 1s ease .3s forwards}
+.hero h1 em{font-style:italic;color:var(--brass-l);font-weight:400}
+.hsub{font-size:1.05rem;font-weight:400;color:var(--silver);line-height:1.75;max-width:500px;margin-bottom:2rem;opacity:0;animation:fu 1s ease .45s forwards}
+.ha{display:flex;flex-wrap:wrap;gap:1rem;align-items:center;opacity:0;animation:fu 1s ease .6s forwards}
+.bm{display:inline-flex;align-items:center;gap:.65rem;padding:1rem 2.25rem;background:var(--brass);color:var(--navy);font-size:.85rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;transition:all .35s;position:relative;overflow:hidden}
+.bm::before{content:'';position:absolute;inset:0;background:var(--brass-l);transform:translateX(-101%);transition:transform .35s}.bm:hover::before{transform:translateX(0)}
+.bm span,.bm svg{position:relative;z-index:1}.bm svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;transition:transform .3s}.bm:hover svg{transform:translateX(3px)}
+.bo{display:inline-flex;align-items:center;gap:.5rem;padding:1rem 1.75rem;border:1px solid var(--steel);color:var(--light);font-size:.85rem;font-weight:500;letter-spacing:.04em;transition:all .3s}
+.bo svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.5}
+.bo:hover{border-color:var(--silver);color:var(--wh);background:rgba(255,255,255,.03)}
+.hnf{display:inline-flex;align-items:center;gap:.5rem;margin-top:1.5rem;font-size:.82rem;color:var(--muted);opacity:0;animation:fu .8s ease .75s forwards}
+.hnf svg{width:16px;height:16px;stroke:var(--brass);fill:none;stroke-width:2}
+.hnf strong{color:var(--brass-l);font-weight:600}
+
+/* Hero results panel */
+.hrp{opacity:0;animation:si 1s ease .5s forwards}
+.hrp-inner{border:1px solid rgba(184,150,46,.12);background:rgba(255,255,255,.02);padding:2.5rem;position:relative}
+.hrp-inner::before{content:'';position:absolute;top:-1px;left:2.5rem;width:50px;height:2px;background:var(--brass)}
+.hrp-label{font-size:.68rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);margin-bottom:2rem}
+.hrp-row{display:flex;justify-content:space-between;align-items:baseline;padding:1rem 0;border-bottom:1px solid rgba(184,150,46,.06)}
+.hrp-row:last-child{border-bottom:none}
+.hrp-amount{font-family:var(--fd);font-size:1.6rem;font-weight:700;color:var(--wh)}
+.hrp-case{font-size:.82rem;color:var(--muted);max-width:180px}
+.hrp-review{display:flex;align-items:center;gap:.75rem;margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(184,150,46,.08)}
+.hrp-stars{display:flex;gap:2px}.hrp-stars svg{width:14px;height:14px;fill:var(--brass-l)}
+.hrp-score{font-family:var(--fd);font-size:1.75rem;font-weight:700;color:var(--wh);line-height:1}
+.hrp-rev-text{font-size:.78rem;color:var(--muted)}
+.hrp-rev-text strong{color:var(--light)}
+
+/* NO FEE BAR */
+.nfb{padding:1rem 0;background:var(--brass);overflow:hidden}
+.nfb-inner{display:flex;align-items:center;justify-content:center;gap:2rem;flex-wrap:wrap}
+.nfb-item{font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--navy);display:flex;align-items:center;gap:.75rem}
+.nfb-dot{width:5px;height:5px;background:rgba(12,26,42,.3);border-radius:50%}
+
+/* PRACTICE AREAS */
+.pa{padding:var(--sp) 0;background:var(--navy)}
+.sh{margin-bottom:3.5rem}
+.sl{font-size:.68rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--brass);margin-bottom:1rem;display:flex;align-items:center;gap:.75rem}
+.sl::before{content:'';width:20px;height:2px;background:var(--brass)}
+.st{font-family:var(--fd);font-size:clamp(1.75rem,3vw,2.5rem);font-weight:700;color:var(--wh);line-height:1.2}
+.ss{font-size:.95rem;font-weight:400;color:var(--silver);max-width:480px;margin-top:.75rem;line-height:1.7}
+.pag{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(184,150,46,.06)}
+.pac{padding:2.25rem;background:var(--navy);transition:all .45s;position:relative;cursor:default}
+.pac::after{content:'';position:absolute;top:0;left:2.25rem;right:2.25rem;height:2px;background:var(--brass);transform:scaleX(0);transition:transform .45s;transform-origin:left}
+.pac:hover{background:var(--navy2)}.pac:hover::after{transform:scaleX(1)}
+.pac h3{font-family:var(--fd);font-size:1.05rem;font-weight:700;color:var(--wh);margin-bottom:.6rem}
+.pac p{font-size:.88rem;font-weight:400;color:var(--muted);line-height:1.65}
+.pac .pa-arrow{display:inline-flex;align-items:center;gap:.4rem;font-size:.72rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--brass);margin-top:1.25rem;opacity:0;transform:translateY(6px);transition:all .35s}
+.pac:hover .pa-arrow{opacity:1;transform:translateY(0)}
+.pa-arrow svg{width:13px;height:13px;stroke:currentColor;fill:none;stroke-width:2}
+
+/* WHY BUCKFIRE */
+.why{padding:var(--sp) 0;background:var(--off);color:var(--navy)}
+.why .sl{color:var(--brass)}.why .sl::before{background:var(--brass)}.why .st{color:var(--navy)}.why .ss{color:var(--steel)}
+.wh{text-align:center;margin-bottom:4rem}.wh .sl{justify-content:center}.wh .ss{margin-left:auto;margin-right:auto}
+.wg{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem}
+.wc{text-align:center;padding:2rem 1.5rem}
+.wc-num{font-family:var(--fd);font-size:2.75rem;font-weight:700;color:var(--brass);line-height:1;margin-bottom:.5rem}
+.wc-label{font-size:.85rem;font-weight:500;color:var(--steel);line-height:1.5}
+
+/* PROCESS */
+.prc{padding:var(--sp) 0;background:var(--navy2)}
+.ph{text-align:center;margin-bottom:4rem}.ph .sl{justify-content:center}.ph .ss{margin-left:auto;margin-right:auto}
+.sr{display:grid;grid-template-columns:repeat(3,1fr);gap:0;position:relative}
+.srl{position:absolute;top:40px;left:16%;right:16%;height:1px;background:linear-gradient(90deg,transparent,var(--brass),transparent);opacity:.25}
+.si{text-align:center;padding:0 2rem;position:relative;z-index:2}
+.scr{width:80px;height:80px;border:1px solid var(--brass);display:flex;align-items:center;justify-content:center;margin:0 auto 1.5rem;background:var(--navy2);transition:all .4s}
+.scr span{font-family:var(--fd);font-size:1.5rem;font-weight:700;color:var(--brass)}
+.si:hover .scr{background:var(--brass)}.si:hover .scr span{color:var(--navy)}
+.si h3{font-family:var(--fd);font-size:1.05rem;font-weight:700;color:var(--wh);margin-bottom:.5rem}
+.si p{font-size:.88rem;font-weight:400;color:var(--silver);line-height:1.7;max-width:260px;margin:0 auto}
+
+/* TESTIMONIALS */
+.tst{padding:var(--sp) 0;background:var(--navy)}
+.th{text-align:center;margin-bottom:4rem}.th .sl{justify-content:center}.th .ss{margin-left:auto;margin-right:auto}
+.tg{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.tc{padding:2.25rem;border:1px solid rgba(184,150,46,.08);background:rgba(255,255,255,.015);position:relative;transition:all .4s}
+.tc:hover{border-color:rgba(184,150,46,.2);background:rgba(255,255,255,.03)}
+.tqm{font-family:var(--fd);font-size:4.5rem;line-height:1;color:var(--brass);opacity:.15;position:absolute;top:.75rem;right:1.25rem}
+.tss{display:flex;gap:2px;margin-bottom:1rem}.tss svg{width:14px;height:14px;fill:var(--brass-l)}
+.tc blockquote{font-size:.9rem;font-weight:400;color:var(--silver);line-height:1.75;font-style:italic;margin-bottom:1.25rem}
+.ta{font-weight:600;font-size:.82rem;color:var(--wh)}.tsv{font-size:.72rem;color:var(--muted);margin-top:.15rem}
+
+/* ABOUT */
+.abt{padding:var(--sp) 0;background:var(--off);color:var(--navy)}
+.abt .sl{color:var(--brass)}.abt .sl::before{background:var(--brass)}.abt .st{color:var(--navy)}
+.ag{display:grid;grid-template-columns:.85fr 1.15fr;gap:4rem;align-items:center}
+.aif{aspect-ratio:4/5;background:var(--light);overflow:hidden;position:relative}
+.aip{width:100%;height:100%;background:linear-gradient(135deg,var(--light),#cdd4db);display:flex;align-items:center;justify-content:center;color:var(--steel);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase}
+.abt h2{font-family:var(--fd);font-size:clamp(1.5rem,2.5vw,2rem);font-weight:700;color:var(--navy);line-height:1.3;margin-bottom:1.25rem}
+.abt p{font-size:.95rem;font-weight:400;color:var(--steel);line-height:1.8;margin-bottom:1rem}
+.ab-badges{display:flex;gap:1.5rem;margin-top:1.5rem;padding-top:1.5rem;border-top:1px solid rgba(184,150,46,.15)}
+.ab-badge{display:flex;align-items:center;gap:.4rem;font-size:.78rem;font-weight:600;color:var(--brass);letter-spacing:.03em}
+.ab-badge svg{width:16px;height:16px;stroke:var(--brass);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* FAQ */
+.faq{padding:var(--sp) 0;background:var(--navy)}
+.fl{display:grid;grid-template-columns:.4fr 1fr;gap:4rem;align-items:start}
+.fis{border-top:1px solid rgba(184,150,46,.08)}
+.fi{border-bottom:1px solid rgba(184,150,46,.08)}
+.fq{display:flex;align-items:center;justify-content:space-between;width:100%;padding:1.4rem 0;text-align:left;font-family:var(--fd);font-size:1rem;font-weight:400;color:var(--wh);cursor:pointer;transition:color .3s}
+.fq:hover{color:var(--brass-l)}
+.fq svg{width:18px;height:18px;stroke:var(--muted);fill:none;stroke-width:1.5;flex-shrink:0;transition:transform .3s,stroke .3s}
+.fi.op .fq svg{transform:rotate(45deg);stroke:var(--brass)}
+.fa{max-height:0;overflow:hidden;transition:max-height .4s ease}.fi.op .fa{max-height:250px}
+.fa p{padding-bottom:1.25rem;font-size:.9rem;font-weight:400;color:var(--silver);line-height:1.75}
+
+/* CONTACT */
+.cta{padding:var(--sp) 0;background:var(--navy2);position:relative;overflow:hidden}
+.cbg{position:absolute;inset:0;background:radial-gradient(ellipse 50% 60% at 75% 50%,rgba(184,150,46,.04) 0%,transparent 70%);pointer-events:none}
+.cg{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start;position:relative;z-index:2}
+.cit{font-size:1rem;font-weight:400;color:var(--silver);line-height:1.8;margin-bottom:2rem}
+.cd{display:flex;flex-direction:column;gap:1.25rem}
+.cr{display:flex;align-items:center;gap:1rem}
+.ci{width:44px;height:44px;border:1px solid rgba(184,150,46,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci svg{width:18px;height:18px;stroke:var(--brass-l);fill:none;stroke-width:1.5}
+.crl{font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.crv{font-size:.92rem;color:var(--light)}.crv a{transition:color .3s}.crv a:hover{color:var(--brass-l)}
+.cfw{border:1px solid rgba(184,150,46,.1);padding:2.5rem;position:relative;background:rgba(255,255,255,.015)}
+.cfw::before{content:'';position:absolute;top:-1px;left:2.5rem;width:50px;height:2px;background:var(--brass)}
+.cfw h3{font-family:var(--fd);font-size:1.25rem;font-weight:700;color:var(--wh);margin-bottom:.4rem}
+.cfs{font-size:.82rem;font-weight:400;color:var(--silver);margin-bottom:1.75rem}
+.fr{display:grid;grid-template-columns:1fr 1fr;gap:1rem}
+.fg{margin-bottom:1.1rem}
+.fg label{display:block;font-size:.68rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--silver);margin-bottom:.4rem}
+.fg input,.fg textarea,.fg select{width:100%;padding:.85rem 1rem;background:rgba(255,255,255,.03);border:1px solid rgba(168,181,194,.1);color:var(--light);font-family:var(--fb);font-size:.88rem;outline:none;transition:border-color .3s}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--steel)}
+.fg input:focus,.fg textarea:focus,.fg select:focus{border-color:var(--brass)}
+.fg select option{background:var(--navy)}.fg textarea{resize:vertical;min-height:80px}
+.bf{width:100%;padding:1rem;background:var(--brass);color:var(--navy);font-size:.78rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;border:none;cursor:pointer;transition:all .3s;margin-top:.25rem}.bf:hover{background:var(--brass-l)}
+
+/* FOOTER */
+.ft{padding:2rem 0;background:#081320;border-top:1px solid rgba(184,150,46,.06)}
+.fti{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem}
+.ftb{font-family:var(--fd);font-size:.95rem;font-weight:700;color:var(--muted)}.ftb span{color:var(--brass)}
+.ftc{font-size:.72rem;color:var(--muted);opacity:.5;max-width:600px;line-height:1.5}
+.ftd{font-size:.68rem;color:var(--muted);opacity:.4;margin-top:.75rem;max-width:800px;line-height:1.5}
+
+/* STICKY MOBILE */
+.sb{display:none;position:fixed;bottom:0;left:0;right:0;z-index:99;background:var(--navy);border-top:1px solid rgba(184,150,46,.12);padding:.75rem 1rem}
+.sbi{display:flex;gap:.75rem}
+.sb .bm{flex:1;justify-content:center;padding:.85rem;font-size:.75rem}
+.sb .bc{width:48px;height:48px;display:flex;align-items:center;justify-content:center;border:1px solid rgba(184,150,46,.25);flex-shrink:0}
+.sb .bc svg{width:20px;height:20px;stroke:var(--brass-l);fill:none;stroke-width:2}
+
+@media(max-width:960px){
+.nl{display:none}.nt{display:flex}
+.nl.op{display:flex;flex-direction:column;position:absolute;top:100%;left:0;right:0;background:var(--navy);padding:1.5rem 6%;gap:.25rem;border-bottom:1px solid rgba(184,150,46,.08)}
+.nl.op a{padding:.8rem 0;font-size:.88rem;border-bottom:1px solid rgba(255,255,255,.04)}
+.nl.op .nc{margin-top:.5rem;text-align:center;justify-content:center;display:block;padding:.85rem}
+.hg{grid-template-columns:1fr;gap:3rem;padding:7rem 0 4rem}
+.pag{grid-template-columns:1fr}.wg{grid-template-columns:repeat(2,1fr)}
+.sr{grid-template-columns:1fr;gap:2.5rem}.srl{display:none}
+.tg{grid-template-columns:1fr}.ag{grid-template-columns:1fr;gap:2.5rem}
+.fl{grid-template-columns:1fr;gap:2rem}.cg{grid-template-columns:1fr;gap:2.5rem}.fr{grid-template-columns:1fr}
+.ab-badges{flex-wrap:wrap;gap:1rem}
+.sb{display:block}.ft{padding-bottom:calc(2rem + 65px)}
+}
+@media(max-width:600px){
+.hero h1{font-size:2.25rem}.ha{flex-direction:column;width:100%}.bm,.bo{width:100%;justify-content:center}
+.cfw{padding:1.75rem}.wg{grid-template-columns:1fr 1fr;gap:1.5rem}
+.hrp-amount{font-size:1.3rem}.nfb-item{font-size:.68rem}
+}
+</style>
+</head>
+<body>
+
+<nav class="nav" id="nav"><div class="w ni">
+<a href="#" class="nb">Buckfire <span>Law</span></a>
+<ul class="nl" id="nL">
+<li><a href="#cases">Practice Areas</a></li>
+<li><a href="#why">Why Us</a></li>
+<li><a href="#process">How It Works</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="tel:8006061717" class="np"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(800) 606-1717</a></li>
+<li><a href="#contact" class="nc">Free Case Review</a></li>
+</ul>
+<button class="nt" id="nT" aria-label="Menu"><span></span><span></span><span></span></button>
+</div></nav>
+
+<section class="hero">
+<div class="hbg"></div><div class="hlt"></div>
+<div class="w"><div class="hg">
+<div>
+<div class="htag">Ann Arbor Personal Injury Lawyers</div>
+<h1>Injured? You deserve<br/>a firm that <em>fights.</em></h1>
+<p class="hsub">Michigan's top-rated personal injury law firm. We've been winning cases for families across Ann Arbor and the state since 1969 — and you pay nothing unless we win.</p>
+<div class="ha">
+<a href="#contact" class="bm"><span>Free Case Review</span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+<a href="tel:8006061717" class="bo"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call (800) 606-1717</a>
+</div>
+<div class="hnf"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><strong>No Fee Promise</strong>&nbsp;— You pay nothing unless we get you a settlement.</div>
+</div>
+<div class="hrp">
+<div class="hrp-inner">
+<div class="hrp-label">Recent Case Results</div>
+<div class="hrp-row"><div class="hrp-amount">$5.0M</div><div class="hrp-case">Assisted Living Wrongful Death Verdict</div></div>
+<div class="hrp-row"><div class="hrp-amount">$5.0M</div><div class="hrp-case">Motorcycle Accident Judgment</div></div>
+<div class="hrp-row"><div class="hrp-amount">$4.1M</div><div class="hrp-case">Medical Negligence Lawsuit</div></div>
+<div class="hrp-row"><div class="hrp-amount">$3.75M</div><div class="hrp-case">Hospital Malpractice Settlement</div></div>
+<div class="hrp-review">
+<div class="hrp-score">4.9</div>
+<div><div class="hrp-stars"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div class="hrp-rev-text"><strong>847</strong> Google Reviews</div></div>
+</div>
+</div>
+</div>
+</div></div>
+</section>
+
+<div class="nfb"><div class="nfb-inner">
+<span class="nfb-item">No Fee Until You Win <span class="nfb-dot"></span></span>
+<span class="nfb-item">Free Case Consultation <span class="nfb-dot"></span></span>
+<span class="nfb-item">847+ Five-Star Reviews <span class="nfb-dot"></span></span>
+<span class="nfb-item">Serving Michigan Since 1969 <span class="nfb-dot"></span></span>
+</div></div>
+
+<section class="pa" id="cases"><div class="w">
+<div class="sh rv"><div class="sl">Practice Areas</div><h2 class="st">Cases we handle</h2><p class="ss">We represent injury victims across Michigan. If you've been hurt, we can help you understand your options at no cost.</p></div>
+<div class="pag">
+<div class="pac rv"><h3>Car Accidents</h3><p>Rear-end collisions, intersection crashes, distracted driving, and all motor vehicle injuries.</p><div class="pa-arrow">Learn More <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div></div>
+<div class="pac rv rd1"><h3>Truck Accidents</h3><p>Commercial truck and semi-truck crashes involving serious injuries or wrongful death.</p><div class="pa-arrow">Learn More <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div></div>
+<div class="pac rv rd2"><h3>Medical Malpractice</h3><p>Hospital errors, surgical mistakes, misdiagnosis, and birth injuries caused by medical negligence.</p><div class="pa-arrow">Learn More <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div></div>
+<div class="pac rv"><h3>Nursing Home Abuse</h3><p>Neglect, physical abuse, and wrongful death in nursing homes and assisted living facilities.</p><div class="pa-arrow">Learn More <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div></div>
+<div class="pac rv rd1"><h3>Wrongful Death</h3><p>Holding negligent parties accountable when a loved one's death was caused by someone else's actions.</p><div class="pa-arrow">Learn More <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div></div>
+<div class="pac rv rd2"><h3>Motorcycle & Other</h3><p>Motorcycle accidents, dog bites, slip and falls, product liability, sexual assault, and more.</p><div class="pa-arrow">Learn More <svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></div></div>
+</div>
+</div></section>
+
+<section class="why" id="why"><div class="w">
+<div class="wh"><div class="sl rv">Why Buckfire Law</div><h2 class="st rv">The numbers speak for themselves</h2></div>
+<div class="wg">
+<div class="wc rv"><div class="wc-num">55+</div><div class="wc-label">Years Serving Michigan Families</div></div>
+<div class="wc rv rd1"><div class="wc-num">847+</div><div class="wc-label">Five-Star Google Reviews</div></div>
+<div class="wc rv rd2"><div class="wc-num">$5M+</div><div class="wc-label">Largest Single Case Verdict</div></div>
+<div class="wc rv rd3"><div class="wc-num">$0</div><div class="wc-label">Fee Unless You Win</div></div>
+</div>
+</div></section>
+
+<section class="prc" id="process"><div class="w">
+<div class="ph"><div class="sl rv">How It Works</div><h2 class="st rv">Three steps to getting help</h2><p class="ss rv">We make the process simple so you can focus on recovery.</p></div>
+<div class="sr">
+<div class="srl"></div>
+<div class="si rv"><div class="scr"><span>1</span></div><h3>Free Case Review</h3><p>Call or submit the form. A case specialist responds within 15 minutes — typically the same day.</p></div>
+<div class="si rv rd1"><div class="scr"><span>2</span></div><h3>We Build Your Case</h3><p>Our attorneys investigate, gather evidence, and handle all communication with insurance companies.</p></div>
+<div class="si rv rd2"><div class="scr"><span>3</span></div><h3>You Get Compensated</h3><p>We fight for the maximum settlement or verdict. You pay nothing unless we win — guaranteed.</p></div>
+</div>
+</div></section>
+
+<section class="tst" id="testimonials"><div class="w">
+<div class="th"><div class="sl rv">Client Reviews</div><h2 class="st rv">What our clients say</h2><p class="ss rv">4.9 stars across 847+ Google reviews.</p></div>
+<div class="tg">
+<div class="tc rv"><div class="tqm">&ldquo;</div><div class="tss"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><blockquote>"They handled everything from start to finish. I didn't have to worry about a thing while I focused on getting better."</blockquote><div class="ta">Google Review</div><div class="tsv">Car Accident Client</div></div>
+<div class="tc rv rd1"><div class="tqm">&ldquo;</div><div class="tss"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><blockquote>"Professional, responsive, and genuinely cared about my case. The settlement exceeded what I expected."</blockquote><div class="ta">Google Review</div><div class="tsv">Medical Malpractice Client</div></div>
+<div class="tc rv rd2"><div class="tqm">&ldquo;</div><div class="tss"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><blockquote>"After my accident I didn't know where to turn. Buckfire Law guided me through every step and fought hard for my family."</blockquote><div class="ta">Google Review</div><div class="tsv">Wrongful Death Client Family</div></div>
+</div>
+</div></section>
+
+<section class="abt" id="about"><div class="w"><div class="ag">
+<div class="rv"><div class="aif"><div class="aip">[ Team / Office Photo ]</div></div></div>
+<div>
+<div class="sl rv">About the Firm</div>
+<h2 class="rv">Michigan's trusted personal injury firm since 1969.</h2>
+<p class="rv">Buckfire & Buckfire, P.C. has represented injury victims across Michigan for over 55 years. Our attorneys have secured millions in settlements and verdicts for clients in car accidents, medical malpractice, nursing home abuse, wrongful death, and more.</p>
+<p class="rv">Our Ann Arbor office at 343 S. Main Street is steps from the Washtenaw County Circuit Court. Whether you can visit in person or need a remote consultation, our team will meet you where you are — literally.</p>
+<div class="ab-badges rv">
+<div class="ab-badge"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>No Fee Until You Win</div>
+<div class="ab-badge"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>6 Michigan Offices</div>
+<div class="ab-badge"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Best Law Firms Rated</div>
+</div>
+</div>
+</div></div></section>
+
+<section class="faq" id="faq"><div class="w"><div class="fl">
+<div><div class="sl rv">FAQ</div><h2 class="st rv">Common<br/>questions</h2></div>
+<div class="fis">
+<div class="fi rv"><button class="fq" onclick="this.parentElement.classList.toggle('op')">What does "no fee until you win" mean?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="fa"><p>You pay zero legal fees unless we secure a settlement or verdict for your case. We also advance all costs and expenses of pursuing the case, so there is no financial risk to you.</p></div></div>
+<div class="fi rv"><button class="fq" onclick="this.parentElement.classList.toggle('op')">How quickly will I hear back?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="fa"><p>Our case specialists typically respond within 15 minutes during business hours. We know time matters after an injury, and we move quickly.</p></div></div>
+<div class="fi rv"><button class="fq" onclick="this.parentElement.classList.toggle('op')">Do I need to visit your office?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="fa"><p>No. We can meet you at the location of your choice, arrange an investigator interview, or handle everything by phone and email. Whatever works best for your situation.</p></div></div>
+<div class="fi rv"><button class="fq" onclick="this.parentElement.classList.toggle('op')">What types of cases do you handle?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="fa"><p>We handle all personal injury cases including car, truck, and motorcycle accidents, medical malpractice, nursing home abuse, wrongful death, dog bites, slip and falls, and more.</p></div></div>
+<div class="fi rv"><button class="fq" onclick="this.parentElement.classList.toggle('op')">How much is my case worth?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="fa"><p>Every case is different. During your free consultation, our attorneys will assess your situation and give you an honest evaluation of your options and potential outcomes.</p></div></div>
+<div class="fi rv"><button class="fq" onclick="this.parentElement.classList.toggle('op')">Where is the Ann Arbor office?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button><div class="fa"><p>343 S. Main Street, Suite 206, Ann Arbor, MI 48104. Downtown, between W. Liberty and W. William streets, a short walk from the Washtenaw County Circuit Court.</p></div></div>
+</div>
+</div></div></section>
+
+<section class="cta" id="contact"><div class="cbg"></div><div class="w"><div class="cg">
+<div>
+<div class="sl rv">Contact Us</div>
+<h2 class="st rv">Start your free case review</h2>
+<p class="cit rv">Tell us what happened. A case specialist will be in touch — typically within 15 minutes. There's no cost and no obligation.</p>
+<div class="cd rv">
+<div class="cr"><div class="ci"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="crl">Toll-Free</div><div class="crv"><a href="tel:8006061717">(800) 606-1717</a></div></div></div>
+<div class="cr"><div class="ci"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="crl">Ann Arbor Direct</div><div class="crv"><a href="tel:7348883003">(734) 888-3003</a></div></div></div>
+<div class="cr"><div class="ci"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="crl">Ann Arbor Office</div><div class="crv">343 S. Main St, Suite 206<br/>Ann Arbor, MI 48104</div></div></div>
+</div>
+</div>
+<div class="cfw rv">
+<h3>Free Case Review</h3>
+<p class="cfs">We respond within 15 minutes during business hours.</p>
+<div class="fr"><div class="fg"><label for="fn">First Name</label><input type="text" id="fn" placeholder="John"/></div><div class="fg"><label for="ln">Last Name</label><input type="text" id="ln" placeholder="Smith"/></div></div>
+<div class="fr"><div class="fg"><label for="ph">Phone</label><input type="tel" id="ph" placeholder="(555) 123-4567"/></div><div class="fg"><label for="em">Email</label><input type="email" id="em" placeholder="you@email.com"/></div></div>
+<div class="fg"><label for="ct">Type of Case</label><select id="ct"><option value="" disabled selected>Select your case type...</option><option>Car Accident</option><option>Truck Accident</option><option>Motorcycle Accident</option><option>Medical Malpractice</option><option>Nursing Home Abuse</option><option>Wrongful Death</option><option>Dog Bite</option><option>Sexual Assault</option><option>Other Personal Injury</option></select></div>
+<div class="fg"><label for="dt">What happened?</label><textarea id="dt" placeholder="Briefly describe your situation..."></textarea></div>
+<button class="bf" type="button">Submit Free Case Review</button>
+</div>
+</div></div></section>
+
+<footer class="ft"><div class="w">
+<div class="fti">
+<div class="ftb">Buckfire <span>&</span> Buckfire, P.C.</div>
+<div class="ftc">&copy; 2026 Buckfire Law. All rights reserved. Prior results do not guarantee a similar outcome.</div>
+</div>
+<div class="ftd">Attorney Lawrence J. Buckfire is responsible for the content of this website. Office: 28411 Northwestern Highway, Suite 300, Southfield MI 48034. The choice of a lawyer is an important decision and should not be based solely upon advertisements. This is general information and may not apply to your jurisdiction.</div>
+</div></footer>
+
+<div class="sb"><div class="sbi">
+<a href="#contact" class="bm"><span>Free Case Review</span></a>
+<a href="tel:8006061717" class="bc" aria-label="Call"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
+</div></div>
+
+<script>
+const n=document.getElementById('nav');window.addEventListener('scroll',()=>n.classList.toggle('sc',scrollY>50));
+const t=document.getElementById('nT'),l=document.getElementById('nL');t.addEventListener('click',()=>l.classList.toggle('op'));l.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>l.classList.remove('op')));
+const o=new IntersectionObserver(e=>{e.forEach(e=>{if(e.isIntersecting){e.target.classList.add('v');o.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -30px 0px'});document.querySelectorAll('.rv').forEach(e=>o.observe(e));
+document.querySelectorAll('a[href^="#"]').forEach(a=>{a.addEventListener('click',e=>{e.preventDefault();const t=document.querySelector(a.getAttribute('href'));if(t)t.scrollIntoView({behavior:'smooth',block:'start'})})});
+</script>
+</body>
+</html>
